@@ -28,3 +28,5 @@ These examples are fictional. Choose a claim you could explain in an interview. 
 - [ ] Text copied from the exported file reads in the intended order.
 
 Practice the first bullet aloud with the [behavioral interview guide](https://github.com/piripiriai/behavioral-interview-guide).
+
+Check a redacted draft with the [PiriPiri AI CV checker](https://piripiriai.com/cv-checker) or choose a rehearsal exercise from the [practice library](https://piripiriai.github.io/).
